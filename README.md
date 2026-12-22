@@ -1,4 +1,4 @@
-# 🛡️ Ashutosh Kumar Ray — Cybersecurity Portfolio
+<h1><img src="profile-photo.png" width="80" align="center" alt="Cybersecurity artwork"> Ashutosh Kumar Ray — Cybersecurity Portfolio</h1>
 
 ![Certificates](https://img.shields.io/badge/Certificates-30-blue) ![Fortinet](https://img.shields.io/badge/Fortinet-NSE%201%20%7C%202%20%7C%203-red) ![Cisco](https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7) ![Google](https://img.shields.io/badge/Google-Cybersecurity%20Cert-4285F4) ![TryHackMe](https://img.shields.io/badge/TryHackMe-SAL1-212C42) ![Status](https://img.shields.io/badge/Status-Actively%20Learning-brightgreen)
 
